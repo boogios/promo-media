@@ -12,3 +12,4 @@
 | `videos/dayblocks_zh_tw_promo_9x16.mp4` | 3,228,148 B | DayBlocks(每日計畫) 대만 번체 중국어 9:16 홍보 영상 |
 | `videos/sumora_zh_tw_promo_9x16.mp4` | 3,121,283 B | Sumora(簡易記帳 - Sumora) 대만 번체 중국어 9:16 홍보 영상 |
 | `videos/teleprompter_zh_tw_promo_9x16.mp4` | 4,163,589 B | 提詞器(Simple Teleprompter) 대만 번체 중국어 9:16 홍보 영상 |
+| `videos/lockscreenmemo_zh_tw_promo_9x16.mp4` | 3,265,732 B | Lock Screen Memo(잠금화면 메모: 메모 위젯) 대만 번체 중국어 9:16 홍보 영상 |
