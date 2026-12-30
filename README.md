@@ -14,3 +14,4 @@
 | `videos/teleprompter_zh_tw_promo_9x16.mp4` | 4,163,589 B | 提詞器(Simple Teleprompter) 대만 번체 중국어 9:16 홍보 영상 |
 | `videos/lockscreenmemo_zh_tw_promo_9x16.mp4` | 3,265,732 B | Lock Screen Memo(잠금화면 메모: 메모 위젯) 대만 번체 중국어 9:16 홍보 영상 |
 | `nowlog/nowlog_vlog_9x16.mp4` | 7,874,348 B | Nowlog 감성 데일리 브이로그 9:16 (14.4초 · 언어/프로모 문구 없음 · KR/JP/TW 공용) |
+| `nowlog/nowlog_vlog_v2_9x16.mp4` | 9,659,042 B | Nowlog 찐 일상 브이로그 9:16 v2 (13.2초 · 9컷 하드컷 · 중앙 흰색 시각만 · 언어/프로모 문구 없음 · KR/JP/TW 공용) |
